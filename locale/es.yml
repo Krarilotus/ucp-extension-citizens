@@ -8,3 +8,5 @@ ui.disable-spawning-of-drunk-people: Impedir la aparición de borrachos
 ui.disable-spawning-of-chickens: Impedir la aparición de gallinas
 ui.disable-spawning-of-the-jester: Impedir la aparición del bufón
 tags.behavior: Comportamiento
+balance_changes: Cambios de equilibrio
+cat_workers_healing: Trabajadores y curación

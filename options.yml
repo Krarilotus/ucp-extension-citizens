@@ -5,7 +5,7 @@ options:
     header: '{{ui.citizens}}'
     text: '{{ui.control-citizens-non-military-units}}'
     hasHeader: true
-    category: ['{{ui.citizens}}']
+    category: ['{{balance_changes}}', '{{cat_workers_healing}}']
     children:
     - display: GroupBox
       header: '{{ui.control-spawning}}'

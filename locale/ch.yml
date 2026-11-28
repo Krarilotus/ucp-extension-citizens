@@ -8,3 +8,5 @@ ui.disable-spawning-of-drunk-people: 禁止生成醉汉
 ui.disable-spawning-of-chickens: 禁止生成鸡
 ui.disable-spawning-of-the-jester: 禁止生成弄臣
 tags.behavior: 行为
+balance_changes: 平衡调整
+cat_workers_healing: 工人与治疗

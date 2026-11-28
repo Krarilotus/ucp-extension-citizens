@@ -8,3 +8,5 @@ ui.disable-spawning-of-drunk-people: جلوگیری از پیدایش افراد
 ui.disable-spawning-of-chickens: جلوگیری از پیدایش مرغ‌ها
 ui.disable-spawning-of-the-jester: جلوگیری از پیدایش دلقک
 tags.behavior: رفتار
+balance_changes: تغییرات توازن
+cat_workers_healing: کارگران و درمان

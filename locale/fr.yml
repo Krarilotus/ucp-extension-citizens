@@ -8,3 +8,5 @@ ui.disable-spawning-of-drunk-people: Empêcher l’apparition des ivrognes
 ui.disable-spawning-of-chickens: Empêcher l’apparition des poules
 ui.disable-spawning-of-the-jester: Empêcher l’apparition du bouffon
 tags.behavior: Comportement
+balance_changes: Modifications de l'équilibrage
+cat_workers_healing: Ouvriers et soins

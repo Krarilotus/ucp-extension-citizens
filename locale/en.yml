@@ -8,3 +8,5 @@ ui.disable-spawning-of-drunk-people: Disable spawning of drunk people
 ui.disable-spawning-of-chickens: Disable spawning of chickens
 ui.disable-spawning-of-the-jester: Disable spawning of the jester
 tags.behavior: Behavior
+balance_changes: Balance Changes
+cat_workers_healing: Workers and healing

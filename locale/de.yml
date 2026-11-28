@@ -8,3 +8,5 @@ ui.disable-spawning-of-drunk-people: Keine Betrunkenen erscheinen lassen
 ui.disable-spawning-of-chickens: Keine Hühner erscheinen lassen
 ui.disable-spawning-of-the-jester: Keinen Hofnarren erscheinen lassen
 tags.behavior: Verhalten
+balance_changes: Balance-Änderungen
+cat_workers_healing: Arbeiter und Heilung
